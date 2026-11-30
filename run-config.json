@@ -27,6 +27,10 @@
             "url": "visa/index.html"
           },
           {
+            "name": "签证 DIY",
+            "url": "diy/index.html"
+          },
+          {
             "name": "世界地图",
             "url": "world/index.html"
           },
@@ -142,6 +146,10 @@
     {
       "name": "签证速查",
       "url": "visa/index.html"
+    },
+    {
+      "name": "签证 DIY",
+      "url": "diy/index.html"
     },
     {
       "name": "世界地图",
