@@ -5,7 +5,8 @@ tags: [马老师杂谈, 天幕红尘, 叶子农, 见路不走, 因果不虚]
 description: 久悟杠子面开张头一天，老九第一次尝到没失败的滋味。方迪说：这不是运气，是因果不虚。
 cover: /images/tianmu-hongchen-ch43.jpg
 abbrlink: tianmu-hongchen-43
-date: 2027-01-12 12:00:00
+date: 2020-02-12 12:00:00
+updated: 2020-02-12 12:00:00
 ---
 
 豆豆写小说，最狠的地方不是写死人，是写活人。
