@@ -5,7 +5,8 @@ tags: [马老师杂谈, 天幕红尘, 叶子农, 见路不走, 方迪, 硬道理
 description: 方迪上午还在验面条，下午就给自己买了块墓地。戴梦岩想死，方迪说：你不能死，活着就是支持。
 cover: /images/tianmu-hongchen-ch47.jpg
 abbrlink: tianmu-hongchen-47
-date: 2027-01-16 12:00:00
+date: 2020-02-16 12:00:00
+updated: 2020-02-16 12:00:00
 ---
 
 《天幕红尘》写到第47章，豆豆忽然把节奏放慢了。
