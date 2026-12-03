@@ -5,7 +5,8 @@ tags: [马老师杂谈, 天幕红尘, 叶子农, 见路不走, 民主, 大茶缸
 description: 叶子农死后，两只木箱交到张志诚手里，笔记里的三段话，比他活着时说的都狠。
 cover: /images/tianmu-hongchen-ch49.jpg
 abbrlink: tianmu-hongchen-49
-date: 2027-01-18 12:00:00
+date: 2020-02-18 12:00:00
+updated: 2020-02-18 12:00:00
 ---
 
 叶子农死了。
