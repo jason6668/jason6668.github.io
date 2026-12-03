@@ -5,7 +5,8 @@ tags: [马老师杂谈, 天幕红尘, 叶子农, 见路不走, 奥布莱恩, 多
 description: 奥布莱恩没动刀也没动枪，他只推了一张骨牌：让叶子农不再是老百姓。
 cover: /images/tianmu-hongchen-ch21.jpg
 abbrlink: tianmu-hongchen-21
-date: 2026-12-21 12:00:00
+date: 2020-01-21 12:00:00
+updated: 2020-01-21 12:00:00
 ---
 
 豆豆写坏人，从来不写青面獠牙。
