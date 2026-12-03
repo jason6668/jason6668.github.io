@@ -5,7 +5,8 @@ tags: [马老师杂谈, 天幕红尘, 叶子农, 见路不走, 方迪, 老黄牛
 description: 方迪一天招了两个人：一个老黄牛收下，一个大堂经理拒了。收谁拒谁，豆豆写的就是用人的底线。
 cover: /images/tianmu-hongchen-ch35.jpg
 abbrlink: tianmu-hongchen-35
-date: 2027-01-04 12:00:00
+date: 2020-02-04 12:00:00
+updated: 2020-02-04 12:00:00
 ---
 
 豆豆写小说，最狠的地方从来不是大场面，是日常。
