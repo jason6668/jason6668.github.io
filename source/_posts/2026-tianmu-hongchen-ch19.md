@@ -5,7 +5,8 @@ tags: [马老师杂谈, 天幕红尘, 叶子农, 见路不走, 决斗]
 description: 乔治摆出20万美元和两个命题，叶子农看都没看题，先把钱装进袋子，一句话就让决斗结束了。
 cover: /images/tianmu-hongchen-ch19.jpg
 abbrlink: tianmu-hongchen-19
-date: 2026-12-19 12:00:00
+date: 2020-01-19 12:00:00
+updated: 2020-01-19 12:00:00
 ---
 
 豆豆写《天幕红尘》，最狠的地方不是写人怎么死的，是写人怎么活的。
