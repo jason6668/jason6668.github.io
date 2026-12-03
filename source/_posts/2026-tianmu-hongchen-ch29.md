@@ -5,7 +5,8 @@ tags: [马老师杂谈, 天幕红尘, 叶子农, 见路不走, 戴梦岩, 汉奸
 description: 戴梦岩在元宵晚会被万人齐喊“汉奸婆，下去”，车被砸碎，豆豆写透了扣帽子是怎么杀人的。
 cover: /images/tianmu-hongchen-ch29.jpg
 abbrlink: tianmu-hongchen-29
-date: 2026-12-29 12:00:00
+date: 2020-01-29 12:00:00
+updated: 2020-01-29 12:00:00
 ---
 
 豆豆写小说，下手是真狠。
