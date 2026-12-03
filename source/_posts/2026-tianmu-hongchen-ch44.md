@@ -5,7 +5,8 @@ tags: [马老师杂谈, 天幕红尘, 叶子农, 见路不走, 平常过日子]
 description: 1992年8月12日，巴黎，天气晴朗。叶子农穿着白色卫衣去吃法国大餐，走出餐馆就倒在了台阶上。
 cover: /images/tianmu-hongchen-ch44.jpg
 abbrlink: tianmu-hongchen-44
-date: 2027-01-13 12:00:00
+date: 2020-02-13 12:00:00
+updated: 2020-02-13 12:00:00
 ---
 
 豆豆写小说，下手是真狠。
