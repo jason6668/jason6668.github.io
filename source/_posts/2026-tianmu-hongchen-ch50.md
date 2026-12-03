@@ -5,7 +5,8 @@ tags: [马老师杂谈, 天幕红尘, 叶子农, 见路不走, 戴梦岩, 尊重
 description: 戴梦岩揣着一句质问飞到纽约，见了奥布莱恩却一句话没说，转身走了。豆豆用一章写“没说出口”，比说出口更狠。
 cover: /images/tianmu-hongchen-ch50.jpg
 abbrlink: tianmu-hongchen-50
-date: 2027-01-19 12:00:00
+date: 2020-02-19 12:00:00
+updated: 2020-02-19 12:00:00
 ---
 
 豆豆写到第50章，整本书的气口忽然收住了。
