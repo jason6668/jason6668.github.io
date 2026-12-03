@@ -5,7 +5,8 @@ tags: [马老师杂谈, 天幕红尘, 叶子农, 见路不走, 戴梦岩]
 description: 叶子农死后，一只定做的国旗打火机成了抢手货。沈彪一句“凭啥”，把戴梦岩钉在了耻辱柱上。
 cover: /images/tianmu-hongchen-ch48.jpg
 abbrlink: tianmu-hongchen-48
-date: 2027-01-17 12:00:00
+date: 2020-02-17 12:00:00
+updated: 2020-02-17 12:00:00
 ---
 
 叶子农死了，故事却没完。
