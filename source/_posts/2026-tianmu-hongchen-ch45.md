@@ -5,7 +5,8 @@ tags: [马老师杂谈, 天幕红尘, 叶子农, 见路不走, 方迪, 暴雨]
 description: 方迪等了一天又一天，电视里一句话，刀就砍下来了。这一章写的是：死讯不可怕，等死讯才可怕。
 cover: /images/tianmu-hongchen-ch45.jpg
 abbrlink: tianmu-hongchen-45
-date: 2027-01-14 12:00:00
+date: 2020-02-14 12:00:00
+updated: 2020-02-14 12:00:00
 ---
 
 豆豆写小说，最狠的地方不是写人怎么死的，是写人怎么等死的。
