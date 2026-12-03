@@ -5,7 +5,8 @@ tags: [马老师杂谈, 天幕红尘, 叶子农, 见路不走, 罗家明]
 description: 罗家明站在莫斯科12楼的窗前，150口油井、亿万富翁梦，一夜之间全碎了。豆豆开篇就杀人，杀给你看什么叫权力经济。
 cover: /images/tianmu-hongchen-ch01.jpg
 abbrlink: tianmu-hongchen-01
-date: 2026-12-01 12:00:00
+date: 2020-01-01 12:00:00
+updated: 2020-01-01 12:00:00
 ---
 
 豆豆写小说，下手是真狠。
