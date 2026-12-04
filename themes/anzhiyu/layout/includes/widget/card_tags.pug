@@ -10,11 +10,11 @@ if theme.aside.card_tags.enable
       a#aside-tags-toggle(href="javascript:void(0);") 展开全部
       script.
         (function () {
-          var box = document.querySelector('.card-tags .card-tag-cloud');
-          if (!box) return;
-          var links = box.querySelectorAll('a');
           var btn = document.getElementById('aside-tags-toggle');
           if (!btn) return;
+          var box = btn.parentElement.querySelector('.card-tag-cloud');
+          if (!box) return;
+          var links = box.querySelectorAll('a');
           if (links.length <= 40) { btn.style.display = 'none'; return; }
           var expanded = false;
           function apply() {
@@ -26,4 +26,4 @@ if theme.aside.card_tags.enable
         })();
     hr
 
-// sidebar tags toggle redeploy 2026-12-04 v4 (cache-bust 14:52)
+// sidebar tags toggle redeploy 2026-12-04 v5 (cache-bust 22:28)
