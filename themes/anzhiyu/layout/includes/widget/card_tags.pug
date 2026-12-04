@@ -7,4 +7,21 @@ if theme.aside.card_tags.enable
         .card-tag-cloud!= cloudTags({source: site.tags, minfontsize: 1.05, maxfontsize: 1.05, limit: tagLimit, unit: 'rem', color: true, highlightTags: theme.aside.card_tags.highlightTags})
       else
         .card-tag-cloud!= cloudTags({source: site.tags, minfontsize: 1.05, maxfontsize: 1.05, limit: tagLimit, unit: 'rem', color: false, highlightTags: theme.aside.card_tags.highlightTags})
+      a#aside-tags-toggle(href="javascript:void(0);") 展开全部
+      script.
+        (function () {
+          var box = document.querySelector('.card-tags .card-tag-cloud');
+          if (!box) return;
+          var links = box.querySelectorAll('a');
+          var btn = document.getElementById('aside-tags-toggle');
+          if (!btn) return;
+          if (links.length <= 40) { btn.style.display = 'none'; return; }
+          var expanded = false;
+          function apply() {
+            for (var i = 40; i < links.length; i++) links[i].style.display = expanded ? '' : 'none';
+            btn.textContent = expanded ? '收起' : '展开全部（共' + links.length + '个）';
+          }
+          btn.addEventListener('click', function () { expanded = !expanded; apply(); });
+          apply();
+        })();
     hr
