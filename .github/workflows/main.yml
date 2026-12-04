@@ -5,13 +5,15 @@ on:
     branches:
       - master
 
+
 permissions:
   contents: write
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
-
+    env:
+      NODE_OPTIONS: --max-old-space-size=4096
     steps:
       - name: Checkout blog source
         uses: actions/checkout@v4
