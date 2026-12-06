@@ -10,11 +10,11 @@ tags:
   - 文学
   - 社会观察
 description: 《阿Q正传》逐节分析第一篇：阿Q是谁，"精神胜利法"是怎么炼成的，以及今天的阿Q在哪里。
-cover: /images/aq-zhengzhuan-1.jpg
+cover: /images/aq-zhengzhuan-1-cover.jpg
 abbrlink: aq-zhengzhuan-1
 ---
 
-![《阿Q正传》第一篇：精神胜利法，是怎么炼成的](/images/aq-zhengzhuan-1.jpg)
+![《阿Q正传》第一篇：精神胜利法，是怎么炼成的](/images/aq-zhengzhuan-1-cover.jpg)
 
 上一篇写完了《狂人日记》第三篇，留了钩子：阿Q那一篇，下一篇单写。这一篇，就是阿Q。这一篇写《阿Q正传》的序和"优胜记略"，写阿Q是谁，写"精神胜利法"是怎么炼成的，写阿Q想"革命"，写阿Q和狂人的对照。恋爱、生计、革命、大团圆，后面一篇一篇写。
 
