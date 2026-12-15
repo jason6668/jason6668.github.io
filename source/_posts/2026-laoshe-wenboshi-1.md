@@ -5,7 +5,7 @@ tags: [马老师杂谈, 老舍, 文博士, 文学, 社会观察]
 description: 老舍写留美博士回国找不到事做，最后靠关系和入赘上位，今天读来句句扎心。
 cover: /images/laoshe-wenboshi-cover.jpg
 abbrlink: laoshe-wenboshi-1
-date: 2026-12-15 14:05:00
+date: 2026-12-15 13:50:00
 ---
 
 ## ① 博士回国半年，没人要
