@@ -5,7 +5,7 @@ tags: [马老师杂谈, 老舍, 离婚, 文学, 社会观察]
 description: 老舍1933年的《离婚》写一群财政所小科员凑合过日子的婚姻，九十多年后看，凑合的还是同一批人
 cover: /images/laoshe-lihun-cover.jpg
 abbrlink: laoshe-lihun-1
-date: 2026-12-15 14:00:00
+date: 2026-12-15 13:50:00
 ---
 
 ![老舍《离婚》](/images/laoshe-lihun-cover.jpg)
