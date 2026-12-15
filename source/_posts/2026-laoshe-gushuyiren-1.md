@@ -5,7 +5,7 @@ tags: [马老师杂谈, 老舍, 鼓书艺人, 文学, 社会观察]
 description: 方宝庆一家逃到重庆靠唱大鼓活命，老舍写的不是旧艺人，是今天每一个靠手艺吃饭却被流量和资本拿捏的普通人。
 cover: /images/laoshe-gushuyiren-cover.jpg
 abbrlink: laoshe-gushuyiren-1
-date: 2026-12-15 14:15:00
+date: 2026-12-15 13:52:00
 ---
 
 ## ① 一面大鼓，一把三弦，一家人挤在一条逃难的船上
