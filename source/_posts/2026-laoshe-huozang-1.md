@@ -5,7 +5,7 @@ tags: [马老师杂谈, 老舍, 火葬, 文学, 社会观察]
 description: 老舍写一座小城在炮火里怎样分出英雄、汉奸和普通人，今天读来，烧掉的不只是房子，还有人心里那点侥幸。
 cover: /images/laoshe-huozang-cover.jpg
 abbrlink: laoshe-huozang-1
-date: 2026-12-15 14:10:00
+date: 2026-12-15 13:52:00
 ---
 
 ## ① 一座没人听说过的小城，为什么值得老舍写一整本书
