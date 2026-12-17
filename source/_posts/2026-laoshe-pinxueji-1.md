@@ -5,7 +5,7 @@ tags: [马老师杂谈, 老舍, 贫血集, 文学, 社会观察]
 description: 老舍1943年在重庆写下《贫血集》五篇，写收藏家为画低头、农场主任事事没有问题、青年教师守住干净，抗战后方的人心全在里面。
 cover: /images/laoshe-pinxueji-cover.jpg
 abbrlink: laoshe-pinxueji-1
-date: 2026-12-17 09:10:00
+date: 2026-12-17 08:45:00
 
 ---
 
