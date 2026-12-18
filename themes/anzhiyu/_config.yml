@@ -28,6 +28,7 @@ menu:
     马老师专属面板: https://vps.8818618.xyz/ || anzhiyu-icon-server
     马老师专属订阅转换: https://sub.8818618.xyz/ || anzhiyu-icon-arrows-rotate
     马老师专属隧道面板: https://tunnel.8818618.xyz/ || anzhiyu-icon-road
+    马老师专属翻墙教程: https://fq.8818618.xyz/ || anzhiyu-icon-paper-plane
   我的:
     音乐馆: /music/ || anzhiyu-icon-music
     追番页: /bangumis/ || anzhiyu-icon-bilibili
@@ -369,6 +370,8 @@ footer:
         link: https://pdf.8818618.xyz/
       - title: 马老师专属网盘搜索
         link: https://mip.8818618.xyz/
+      - title: 马老师专属翻墙教程
+        link: https://fq.8818618.xyz/
     - title: 我的
       links:
       - title: 音乐馆
