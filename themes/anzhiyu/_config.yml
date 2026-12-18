@@ -41,11 +41,6 @@ nav:
   travelling: false
   clock: false
   menu:
-  - title: 网页
-    item:
-    - name: 看剧
-      link: lbj.8818618.xyz
-      icon: /img/favicon.ico
   - title: 项目
     item:
     - name: 马老师图床
