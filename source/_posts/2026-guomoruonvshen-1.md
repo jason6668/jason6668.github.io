@@ -5,7 +5,7 @@ tags: [马老师杂谈, 郭沫若, 女神, 凤凰涅槃, 文学]
 description: 《女神》1921年8月由上海泰东图书局出版，是郭沫若第一部诗集。《凤凰涅槃》《天狗》《地球，我的母亲》《炉中煤》都在里面，一嗓子喊醒了五四的年轻人。
 cover: /images/guomoruonvshen-cover.jpg
 abbrlink: guomoruonvshen-1
-date: 2026-12-18 11:00:00
+date: 2026-12-18 11:01:00
 ---
 
 ## ① 一本诗集，掀了旧诗的屋顶
