@@ -159,3 +159,5 @@ date: 2026-12-23 11:15:00
 原文来源：Nomura Connects，2026年12月14日，陆挺《China in 2027: Sluggish Growth and the Challenge to Find Durable Returns》：https://www.nomuraconnects.com/focused-thinking-posts/china-in-2027-sluggish-growth-and-the-challenge-to-find-durable-returns/
 
 文中预测数字均为野村机构观点，事实与推断已在正文中分层标注，请读者自行判断，不构成投资建议。
+
+<!-- rebuild 20261223 -->
